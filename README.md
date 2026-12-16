@@ -1,2 +1,2 @@
 # BMTH-Merch-Store
-Ukázkový e-shop s administrací – semestrální projekt A4TWW
+Ukázkový e-shop s administrací – semestrální projekt AP5WA
